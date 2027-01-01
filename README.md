@@ -16,6 +16,8 @@ The customized firmware includes a memory test function using PRBS sequence.
 
 Altera JBC implementation for Raspberry Pi Pico boards, adapted (forked) for use with CycloMod board
 
+Note: This version of JBC playerremoves support for pre/post ambles to reduce memory consumption.  These are not needed on CycloMod since the Cyclone 10LP is the only device in the JTAG chain.
+
 ## CycloMod
 
 * Build the project to create pico_jbc.uf2
